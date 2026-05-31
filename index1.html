@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>IMC</title>
+    <script type="text/javascript">
+    function calcularImc(){
+        var a,p,imc;
+        a= parseFloat(document.getElementById("txt_altura1").value);
+        p= parseFloat(document.getElementById("txt_peso1").value)
+        imc=p/(a*a);
+        document.getElementById("txt_IMC").value=imc;
+    }
+  </script>
+  </head>
+            <body>
+                <form name="FRM_iMC">
+              <input type="text" name="text_peso" id="txt_peso1" placeholder="PESO"><br>
+              <input type="text" name="txt_altura" id="txt_altura1" placeholder="ALTURA"><br>
+              <input type="text" name="txt_IMC" id="txt_IMC" placeholder="IMC"><br>
+              <input type="button" value="C.IMC" onclick="calcularImc()"><br>
+                </form>
+                </body>
+</html>
+            
+    
+
+
